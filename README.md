@@ -113,6 +113,7 @@ For a complete Suno workflow.
 ### Post-Production
 
 - [Audacity](https://www.audacityteam.org) — Free open-source DAW.
+- [Audio Visualizer Online — Suno Music Visualizer](https://audiovisualizeronline.com/suno-music-visualizer) — Turn Suno tracks into tap-sync karaoke lyric videos and 608x1080 Spotify Canvas loops locally in browser.
 - [LALAL.AI](https://www.lalal.ai) — Stem separation for remixing Suno tracks.
 - [Adobe Audition](https://www.adobe.com/products/audition.html) — Professional post-production.
 
