@@ -43,6 +43,7 @@ Tools that help you write better Suno prompts before generating.
 - [**AceTagGen**](https://acetaggen.com) — Free structured prompt builder for Suno AI. Pick mood, genre, instruments, SFX from 3,000+ curated tags; outputs a Suno-ready prompt that respects the 200-character Style field. Includes quality-score validator, example library, and AI Chat mode (Premium).
 - [Suno Prompt Builder at usesuno.com](https://usesuno.com/tools) — Community-built prompt helpers.
 - Generic LLMs (ChatGPT, Claude) — Can generate prompts but often exceed Suno's 200-char Style limit and include tags Suno silently ignores.
+- [**MusicToVideo (Suno to Video)**](https://musictovideo.im/suno-to-video) — Browser tool that turns MP3, WAV, Suno, or Udio tracks into beat-synced music videos. Includes a $0 browser spectrum visualizer with instant export, Fast MV (20 cr), and Cinema MV (45 cr) on one-time packs ($4.90 / $9.90, zero subscriptions).
 
 ---
 
